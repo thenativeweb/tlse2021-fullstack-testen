@@ -8,7 +8,7 @@
     "defekt": "7.3.2",
     "express": "4.17.1",
     "flaschenpost": "5.0.41",
-    "mongodb": "4.0.1",
+    "mongodb": "7.9.0",
     "processenv": "3.0.8",
     "uuid": "8.3.2",
     "validate-value": "9.1.3"
